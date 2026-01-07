@@ -21,8 +21,11 @@ print("Python".isalpha())
 
 # isalnum() -> Alphabets + numbers A-Za-z0-9
 print("Python123".isalnum())  
- 
-# isspace() -> check Only spaces
+
+#isdigit() -> Only digits
+print("123".isdigit())  # True
+
+#isspace() -> check Only spaces
 print("   ".isspace())
 
 #strip() removes any white spaces before and after the string
@@ -39,9 +42,29 @@ str3 = "Nahida Athanikar"
 print(str3.replace("Na", "ZA"))
 print(str3.replace("Nahida", "Rashida"))
 
-#strip is Converts string to list
+#split is Converts string to list
 print(str3.split()) 
 
 #Join() -> list into string
 list1 = ['Nado', 'Attar']
 print(" ".join(list1))
+
+# find()
+# ➡ Finds index of first occurrence
+# ➡ Returns -1 if not found
+print("hello".find("e")) 
+
+#Same as find but gives error if not found
+print("hello".index("l"))
+
+#Counts occurrences
+print("banana".count("a")) 
+
+#startswith() -> Checks starting characters
+print("python".startswith("py"))
+
+print("python".endswith("n"))
+
+
+
+
